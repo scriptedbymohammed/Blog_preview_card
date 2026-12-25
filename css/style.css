@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@500;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+a,span{
+    display: inline-block;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+:root{
+    --white: hsl(0, 0%, 100%);
+    --bg-home: hsl(47, 88%, 63%);
+    --headingHover-color: hsl(47, 88%, 63%);
+    --text-secondary: hsl(0, 0%, 42%); 
+    --text-primary: hsl(0, 0%, 7%);  
+    --border-color:   hsl(0, 0%, 7%); 
+    --boxShadow-color: hsl(0, 0%, 7%);
+}
+
+body{
+    font-family: "Figtree", sans-serif;
+}
+
+#home{
+    background-color: var(--bg-home);
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#home .card{
+    background-color: var(--white);
+    max-width: 384px;
+    padding: 24px;
+    border-radius: 20px;
+    border: 1.6px solid var(--border-color);
+    box-shadow: 8px 8px var(--boxShadow-color);
+}
+
+#home .card img{
+    display: block;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+
+#home .card .tag{  
+    color: var(--text-primary);
+    background-color: var(--bg-home);
+    font-size: 15px;
+    font-weight: 800;
+    padding: 5px 10px;
+    margin:  15px 0 2px;
+    border-radius: 5px;
+}
+
+
+#home .card .publishDate{
+    color: var(--text-primary);
+    font-size: 14px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+
+#home .card h1{
+    color: var(--text-primary);
+    font-size: 24px;
+    font-weight: 800;
+    margin: 15px 0;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+#home .card h1:hover{
+    color: var(--headingHover-color);
+}
+
+#home .card p{
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    margin: 15px 0; 
+}
+
+#home .card .authorInfo{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+
+}
+
+#home .card .authorInfo img{
+    max-width: 40px;
+    max-height: 40px;
+    border-radius: 50%;
+    margin: 15px 20px 15px 0; 
+}
+
+#home .card .authorInfo .authorName{
+    color: var(--text-primary);
+    font-weight: 800;
+}
