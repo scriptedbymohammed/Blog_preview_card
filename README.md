@@ -12,8 +12,8 @@ Users should be able to see hover and focus states for all interactive elements 
 
 ## Links
 
-- Solution URL: [GitHub repository](ADD_REPO_LINK)
-- Live Site URL: [Live demo](ADD_LIVE_LINK)
+- Solution URL: [GitHub repository](https://github.com/scriptedbymohammed/Blog_preview_card)
+- Live Site URL: [Live demo](https://scriptedbymohammed.github.io/Blog_preview_card/)
 
 ## Built with
 
